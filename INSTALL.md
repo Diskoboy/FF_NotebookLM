@@ -4,7 +4,7 @@
 
 Мы распространяем **подписанный** XPI. Его можно ставить в обычном Firefox без Developer Edition и без смены настроек.
 
-1. Скачайте подписанный XPI из **[Releases](https://github.com/YOUR_USERNAME/FF_NotebookLM/releases)** (файл может называться `e3ca67258f2943cbb9f5-1.1.0.xpi` или `add-to-notebooklm.xpi`).
+1. Скачайте подписанный **`add-to-notebooklm.xpi`** из **[Releases](https://github.com/Diskoboy/FF_NotebookLM/releases)**.
 2. Откройте **Дополнения и темы** (`about:addons`).
 3. Шестерёнка → **«Установить дополнение из файла…»** → выберите скачанный XPI.
 

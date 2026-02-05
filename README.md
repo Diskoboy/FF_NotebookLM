@@ -30,7 +30,7 @@
 
 ### Firefox (подписанный XPI — для всех)
 
-1. Скачайте подписанный XPI из раздела **[Releases](https://github.com/YOUR_USERNAME/FF_NotebookLM/releases)** (файл может называться `add-to-notebooklm.xpi` или `e3ca67258f2943cbb9f5-1.1.0.xpi`).
+1. Скачайте подписанный файл **`add-to-notebooklm.xpi`** из раздела **[Releases](https://github.com/Diskoboy/FF_NotebookLM/releases)**.
 2. Откройте **«Дополнения и темы»** (меню Firefox или `about:addons`).
 3. Справа нажмите **шестерёнку** → **«Установить дополнение из файла…»**.
 4. Выберите скачанный **`add-to-notebooklm.xpi`**.
@@ -59,7 +59,7 @@
 
 ## Перед публикацией своего форка
 
-В **`app/app.html`** в блоке «О расширении» ссылка «Firefox port (this repo)» ведёт на `https://github.com/YOUR_USERNAME/FF_NotebookLM`. Замените **`YOUR_USERNAME`** на свой логин GitHub (или полный URL своего репозитория).
+Ссылка на этот репозиторий в расширении: [github.com/Diskoboy/FF_NotebookLM](https://github.com/Diskoboy/FF_NotebookLM).
 
 ---
 
@@ -95,7 +95,7 @@ We distribute a **signed XPI** — you can install it in regular Firefox with no
 
 ### Firefox (signed XPI — for everyone)
 
-1. Download the signed XPI from **[Releases](https://github.com/YOUR_USERNAME/FF_NotebookLM/releases)** (file may be named `add-to-notebooklm.xpi` or `e3ca67258f2943cbb9f5-1.1.0.xpi`).
+1. Download the signed **`add-to-notebooklm.xpi`** from **[Releases](https://github.com/Diskoboy/FF_NotebookLM/releases)**.
 2. Open **Add-ons** (Firefox menu or `about:addons`).
 3. Click the **gear icon** → **Install Add-on From File…**.
 4. Select the downloaded **`add-to-notebooklm.xpi`**.
@@ -118,9 +118,9 @@ From the repo root:
 
 **`add-to-notebooklm.xpi`** will be created in the parent directory. Use it to install in Firefox or upload to addons.mozilla.org.
 
-## Before publishing your fork
+## Repository
 
-In **`app/app.html`**, the “Firefox port (this repo)” link points to `https://github.com/YOUR_USERNAME/FF_NotebookLM`. Replace **`YOUR_USERNAME`** with your GitHub username (or the full URL of your repo).
+In **`app/app.html`**, the “Firefox port (this repo)” link points to [github.com/Diskoboy/FF_NotebookLM](https://github.com/Diskoboy/FF_NotebookLM).
 
 ## License
 

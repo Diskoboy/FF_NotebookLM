@@ -9,13 +9,13 @@
 
 ## 2. Подключить свой репо и отправить код
 
-В папке проекта (**FF_NotebookLM**) выполните (подставьте **ВАШ_ЛОГИН**):
+В папке проекта (**FF_NotebookLM**) выполните :
 
 ```powershell
 cd "f:\Temp\cursor\FF_NotebookLM"
 
-# Заменить origin на ваш репозиторий
-git remote set-url origin https://github.com/ВАШ_ЛОГИН/FF_NotebookLM.git
+# Подключить репозиторий Diskoboy/FF_NotebookLM
+git remote set-url origin https://github.com/Diskoboy/FF_NotebookLM.git
 
 # Добавить все файлы, закоммитить, отправить
 git add .
@@ -33,9 +33,7 @@ git push -u origin main
 2. **Tag:** `v1.1.0` (создать новый тег).
 3. **Release title:** например `v1.1.0 — Firefox port`.
 4. В описание можно вставить краткий текст из README (установка, ссылка на оригинал).
-5. В блок **Attach binaries** перетащите файл **`e3ca67258f2943cbb9f5-1.1.0.xpi`** (ваш подписанный XPI).
+5. В блок **Attach binaries** перетащите файл **`add-to-notebooklm.xpi`**. (Если у вас подписанный файл с другим именем — переименуйте его в `add-to-notebooklm.xpi` перед загрузкой.)
 6. **Publish release**.
-
-После этого в README замените **YOUR_USERNAME** на ваш логин GitHub (поиск по проекту: «YOUR_USERNAME»), чтобы ссылки на Releases вели в ваш репо.
 
 Готово: код на GitHub, подписанный XPI в Releases, пользователи могут качать и ставить в Firefox.
