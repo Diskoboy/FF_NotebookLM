@@ -530,16 +530,15 @@ function showStatus(type, message) {
   statusDiv.textContent = '';
   // For messages with HTML links, parse safely
   if (message.includes('<a ')) {
-    const temp = document.createElement('template');
-    temp.innerHTML = message;
-    // Only allow text nodes and <a>/<br> elements
-    for (const node of temp.content.childNodes) {
+    const doc = new DOMParser().parseFromString(message, 'text/html');
+    for (const node of doc.body.childNodes) {
       if (node.nodeType === Node.TEXT_NODE) {
         statusDiv.appendChild(document.createTextNode(node.textContent));
       } else if (node.nodeName === 'A') {
         const a = document.createElement('a');
-        a.href = node.getAttribute('href');
+        a.href = node.getAttribute('href') || '#';
         a.target = '_blank';
+        a.rel = 'noopener noreferrer';
         a.textContent = node.textContent;
         statusDiv.appendChild(a);
       } else if (node.nodeName === 'BR') {

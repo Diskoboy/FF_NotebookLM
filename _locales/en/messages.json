@@ -232,8 +232,20 @@
     "description": "About section title"
   },
   "settings_aboutText": {
-    "message": "Chrome extension for importing YouTube videos, playlists, channels, web pages and comments into Google NotebookLM. Supports bulk import and multiple Google accounts.",
+    "message": "Firefox port of the Chrome extension Add to NotebookLM by Andy Shaman. Imports YouTube videos, playlists, channels, web pages and comments into Google NotebookLM. Bulk import, multiple Google accounts.",
     "description": "About text"
+  },
+  "settings_aboutOriginal": {
+    "message": "Original (Chrome)",
+    "description": "Link text to original extension"
+  },
+  "settings_aboutPort": {
+    "message": "Firefox port (this repo)",
+    "description": "Link text to this Firefox port repo"
+  },
+  "settings_aboutVersion": {
+    "message": "Add to NotebookLM (Firefox) v1.1.0",
+    "description": "Extension version line"
   },
   "settings_openNotebookLM": {
     "message": "Open NotebookLM",

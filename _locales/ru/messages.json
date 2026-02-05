@@ -232,8 +232,20 @@
     "description": "Заголовок раздела О расширении"
   },
   "settings_aboutText": {
-    "message": "Chrome-расширение для импорта YouTube видео, плейлистов, каналов, веб-страниц и комментариев в Google NotebookLM. Поддержка массового импорта и нескольких аккаунтов Google.",
+    "message": "Порт для Firefox расширения Add to NotebookLM (Chrome) от Andy Shaman. Импорт YouTube видео, плейлистов, каналов, веб-страниц и комментариев в Google NotebookLM. Массовый импорт, несколько аккаунтов Google.",
     "description": "Текст о расширении"
+  },
+  "settings_aboutOriginal": {
+    "message": "Оригинал (Chrome)",
+    "description": "Текст ссылки на оригинальное расширение"
+  },
+  "settings_aboutPort": {
+    "message": "Порт для Firefox (этот репозиторий)",
+    "description": "Текст ссылки на репозиторий порта"
+  },
+  "settings_aboutVersion": {
+    "message": "Add to NotebookLM (Firefox) v1.1.0",
+    "description": "Строка версии расширения"
   },
   "settings_openNotebookLM": {
     "message": "Открыть NotebookLM",

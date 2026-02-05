@@ -1,7 +1,9 @@
-// Background Service Worker for Add to NotebookLM
+// Background for Add to NotebookLM (service worker or page)
 // Handles API calls and message passing between content scripts and popup
 
-importScripts('lib/youtube-comments-api.js', 'lib/comments-to-md.js');
+if (typeof importScripts === 'function') {
+  importScripts('lib/youtube-comments-api.js', 'lib/comments-to-md.js');
+}
 
 // ============================================
 // Utilities

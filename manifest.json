@@ -6,6 +6,16 @@
   "description": "__MSG_extDescription__",
   "default_locale": "en",
 
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "add-to-notebooklm@ff.local",
+      "strict_min_version": "109.0",
+      "data_collection_permissions": {
+        "required": ["browsingActivity"]
+      }
+    }
+  },
+
   "permissions": [
     "tabs",
     "storage",
@@ -25,7 +35,12 @@
   },
 
   "background": {
-    "service_worker": "background.js"
+    "service_worker": "background.js",
+    "scripts": [
+      "lib/youtube-comments-api.js",
+      "lib/comments-to-md.js",
+      "background.js"
+    ]
   },
 
   "action": {

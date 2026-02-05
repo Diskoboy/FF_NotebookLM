@@ -67,7 +67,7 @@
 
     deleteButton = document.createElement('button');
     deleteButton.id = 'nlm-bulk-delete-btn';
-    deleteButton.innerHTML = '🗑️ Delete Selected';
+    deleteButton.textContent = '🗑️ Delete Selected';
     deleteButton.style.cssText = `
       display: none;
       align-items: center;
@@ -183,7 +183,7 @@
     // Show loading state
     deleteButton.disabled = true;
     const deletingText = lang.startsWith('ru') ? 'Удаление...' : 'Deleting...';
-    deleteButton.innerHTML = '⏳ ' + deletingText;
+    deleteButton.textContent = '⏳ ' + deletingText;
     deleteButton.style.opacity = '0.6';
     deleteButton.style.cursor = 'wait';
 
@@ -221,7 +221,7 @@
           ? `✓ Удалено: ${successCount}`
           : `✓ Deleted: ${successCount}`;
 
-        deleteButton.innerHTML = successMsg;
+        deleteButton.textContent = successMsg;
 
         // Reload page after short delay
         setTimeout(() => {
@@ -276,7 +276,7 @@
         ? `🗑️ Удалить (${selectedSources.length})`
         : `🗑️ Delete (${selectedSources.length})`;
 
-      deleteButton.innerHTML = text;
+      deleteButton.textContent = text;
       deleteButton.style.display = 'flex';
       deleteButton.disabled = false;
       deleteButton.style.opacity = '1';
