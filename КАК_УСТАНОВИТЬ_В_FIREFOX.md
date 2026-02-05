@@ -8,7 +8,7 @@
 
 Мы даём подписанный XPI — его можно ставить в обычном Firefox без настроек.
 
-1. Скачайте подписанный **`add-to-notebooklm.xpi`** из **Releases**.
+1. Скачайте **`add-to-notebooklm.xpi`** из **Releases** или из корня репо: [add-to-notebooklm.xpi](https://github.com/Diskoboy/FF_NotebookLM/raw/main/add-to-notebooklm.xpi).
 2. Откройте **Дополнения и темы** (`about:addons`).
 3. Шестерёнка → **«Установить дополнение из файла…»** → выберите скачанный XPI.
 

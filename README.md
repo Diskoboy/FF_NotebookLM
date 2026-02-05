@@ -30,7 +30,7 @@
 
 ### Firefox (подписанный XPI — для всех)
 
-1. Скачайте подписанный файл **`add-to-notebooklm.xpi`** из раздела **[Releases](https://github.com/Diskoboy/FF_NotebookLM/releases)**.
+1. Скачайте подписанный **`add-to-notebooklm.xpi`** — из раздела **[Releases](https://github.com/Diskoboy/FF_NotebookLM/releases)** или прямо из корня репо: [add-to-notebooklm.xpi](https://github.com/Diskoboy/FF_NotebookLM/raw/main/add-to-notebooklm.xpi).
 2. Откройте **«Дополнения и темы»** (меню Firefox или `about:addons`).
 3. Справа нажмите **шестерёнку** → **«Установить дополнение из файла…»**.
 4. Выберите скачанный **`add-to-notebooklm.xpi`**.
@@ -95,7 +95,7 @@ We distribute a **signed XPI** — you can install it in regular Firefox with no
 
 ### Firefox (signed XPI — for everyone)
 
-1. Download the signed **`add-to-notebooklm.xpi`** from **[Releases](https://github.com/Diskoboy/FF_NotebookLM/releases)**.
+1. Download the signed **`add-to-notebooklm.xpi`** from **[Releases](https://github.com/Diskoboy/FF_NotebookLM/releases)** or from the repo root: [add-to-notebooklm.xpi](https://github.com/Diskoboy/FF_NotebookLM/raw/main/add-to-notebooklm.xpi).
 2. Open **Add-ons** (Firefox menu or `about:addons`).
 3. Click the **gear icon** → **Install Add-on From File…**.
 4. Select the downloaded **`add-to-notebooklm.xpi`**.
