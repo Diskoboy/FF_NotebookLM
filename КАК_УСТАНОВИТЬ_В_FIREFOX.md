@@ -96,4 +96,4 @@
 
 5. **Ревью:** после отправки дополнение проверяют модераторы. Обычно это от нескольких часов до нескольких дней. После одобрения его можно опубликовать.
 
-**Важно:** в `manifest.json` уже указан **`browser_specific_settings.gecko.id`** (`add-to-notebooklm@ff.local`). При первой публикации на AMO этот ID закрепится за дополнением; при желании можно сменить на свой домен (например `add-to-notebooklm@yourname.github.io`).
+**Важно:** в манифестах указан **`browser_specific_settings.gecko.id`**: `add-to-notebooklm@diskoboy.github.io` (репозиторий [Diskoboy/FF_NotebookLM](https://github.com/Diskoboy/FF_NotebookLM)). При первой публикации на AMO этот ID закрепится за дополнением.

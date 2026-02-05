@@ -8,7 +8,7 @@
 
   "browser_specific_settings": {
     "gecko": {
-      "id": "add-to-notebooklm@ff.local",
+      "id": "add-to-notebooklm@diskoboy.github.io",
       "strict_min_version": "91.0",
       "data_collection_permissions": {
         "required": ["browsingActivity"]
